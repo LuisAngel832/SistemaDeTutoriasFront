@@ -18,7 +18,7 @@ const NUMERO_PERSONAL = /^\d+$/
 
 // Normaliza la matricula como el backend (MatriculaHelper.paraBusqueda): la de un alumno queda
 // como "S" + 8 digitos ("zs24011236" -> "S24011236"); cualquier otra, sin espacios.
-export const normalizarMatricula = (valor) => {
+const normalizarMatricula = (valor) => {
   const limpio = String(valor ?? '').trim()
   const alumno = MATRICULA_ALUMNO.exec(limpio)
   return alumno ? `S${alumno[1]}` : limpio

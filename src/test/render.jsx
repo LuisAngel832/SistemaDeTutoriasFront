@@ -4,7 +4,7 @@ import { MemoryRouter } from 'react-router-dom'
 import { Toaster } from 'sonner'
 
 // Cliente aislado por prueba: sin reintentos ni cache entre casos.
-export const crearClientePrueba = () =>
+const crearClientePrueba = () =>
   new QueryClient({
     defaultOptions: {
       queries: { retry: false, gcTime: 0 },
