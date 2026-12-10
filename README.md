@@ -24,8 +24,7 @@ Vite que consume la API REST del [backend en Spring Boot](https://github.com/Sht
 ## Funcionalidades
 
 Sigue los mockups de escritorio del 5 oct 2026 (16 pantallas) y el contrato de la API
-documentado en el backend (`docs/API.md`). El plan de la migracion esta en
-[docs/PLAN_NUEVO_MODELO.md](docs/PLAN_NUEVO_MODELO.md).
+documentado en el backend (`docs/API.md`).
 
 ### Acceso
 
@@ -306,9 +305,6 @@ Acceso con contrasena (en lugar de Microsoft y Google):
   muestran bajo su campo.
 - Tutores autorizados: `GET`, `POST /admin/tutores` y `DELETE /admin/tutores/{matricula}`.
 
-Lo que todavia se le pide al backend esta en
-[docs/PENDIENTES_BACKEND.md](docs/PENDIENTES_BACKEND.md).
-
 - **Cliente HTTP** ([`src/api/client.js`](src/api/client.js)): agrega el token, aplica un
   timeout de 15 s, convierte los errores en `ApiError` con el mensaje del backend (y los
   errores por campo en `errores`) y cancela peticiones al desmontar las pantallas.
@@ -336,10 +332,7 @@ validacion (`data: { nrc }`),
 ## Contribuir
 
 Las convenciones de ramas, commits, codigo y el checklist de cada PR estan en
-[CONTRIBUTING.md](CONTRIBUTING.md). El plan del nuevo modelo esta en
-[docs/PLAN_NUEVO_MODELO.md](docs/PLAN_NUEVO_MODELO.md) y el de las mejoras anteriores en
-[docs/PLAN_IMPLEMENTACION.md](docs/PLAN_IMPLEMENTACION.md). La auditoria tecnica del frontend y su seguimiento estan en
-[docs/AUDITORIA_FRONTEND.md](docs/AUDITORIA_FRONTEND.md).
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Solucion de problemas comunes
 

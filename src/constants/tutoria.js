@@ -2,7 +2,6 @@
 // mostrar limites y avisos antes de enviar.
 export const CUPO_MAXIMO = 7
 export const INASISTENCIAS_PERMITIDAS = 2
-export const MINUTOS_LIMITE_CANCELACION = 15
 export const MAX_TEMAS = 10
 export const MAX_CARACTERES_TEMA = 60
 export const MAX_CARACTERES_COMENTARIO = 255

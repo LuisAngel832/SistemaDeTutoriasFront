@@ -17,7 +17,7 @@ export const HorariosSemana = ({ horarios = [], diasConChoque = [], className })
 )
 
 // "LUN" con el nombre completo para lectores de pantalla.
-export const ChipDia = ({ dia, choque = false, className }) => (
+const ChipDia = ({ dia, choque = false, className }) => (
   <span className={clases(styles.chip, choque && styles.choque, className)}>
     <span aria-hidden="true">{formatDiaCorto(dia)}</span>
     <span className={styles.oculto}>{buscarDia(dia)?.nombre ?? dia}</span>

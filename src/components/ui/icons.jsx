@@ -24,14 +24,6 @@ export const IconCrear = () => (
   </svg>
 )
 
-export const IconHorario = () => (
-  <svg {...baseProps}>
-    <rect x="3.5" y="5" width="17" height="15" rx="2.5" />
-    <path d="M3.5 9.5h17M8 3.5v3M16 3.5v3" />
-    <path d="M12 12.5v3l2 1" />
-  </svg>
-)
-
 export const IconExplorar = () => (
   <svg {...baseProps}>
     <circle cx="11" cy="11" r="6.5" />
@@ -83,13 +75,6 @@ export const IconEdificio = () => (
   <svg {...baseProps}>
     <path d="M4 20.5h16M5.5 20.5V9.5L12 4l6.5 5.5v11" />
     <path d="M9 20.5v-5h6v5M9 11.5h.01M12 11.5h.01M15 11.5h.01" />
-  </svg>
-)
-
-export const IconPuerta = () => (
-  <svg {...baseProps}>
-    <path d="M6 20.5V4.8a1 1 0 0 1 .8-1l9-1.6a1 1 0 0 1 1.2 1v17.3" />
-    <path d="M4 20.5h16M13.5 12.5v.01" />
   </svg>
 )
 
@@ -151,17 +136,5 @@ export const IconHistorial = () => (
   <svg {...baseProps}>
     <path d="M10 6.5h10M10 12h10M10 17.5h10" />
     <path d="m3.5 6.5 1.2 1.2L7 5.4M3.5 12l1.2 1.2L7 10.9M3.5 17.5l1.2 1.2L7 16.4" />
-  </svg>
-)
-
-export const IconFlechaIzquierda = () => (
-  <svg {...baseProps}>
-    <path d="M19 12H5m0 0 5.5-5.5M5 12l5.5 5.5" />
-  </svg>
-)
-
-export const IconFlechaDerecha = () => (
-  <svg {...baseProps}>
-    <path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5" />
   </svg>
 )

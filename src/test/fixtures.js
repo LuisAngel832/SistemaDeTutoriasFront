@@ -28,7 +28,7 @@ export const USUARIOS = {
   },
 }
 
-export const tutor = {
+const tutor = {
   matricula: 'S21009342',
   nombre: 'Rocío',
   apellidos: 'Hernández Aguilar',
@@ -37,7 +37,7 @@ export const tutor = {
 
 export const cupo = (ocupados, maximo = 7) => ({ ocupados, maximo, disponibles: maximo - ocupados })
 
-export const horario = (idHorario, dia, horaInicio, horaFin, temas) => ({
+const horario = (idHorario, dia, horaInicio, horaFin, temas) => ({
   idHorario,
   dia,
   horaInicio,
@@ -46,7 +46,7 @@ export const horario = (idHorario, dia, horaInicio, horaFin, temas) => ({
   ...(temas ? { temas } : {}),
 })
 
-export const tutoriaResumen = (cambios = {}) => ({
+const tutoriaResumen = (cambios = {}) => ({
   idTutoria: 12,
   materia: { idMateria: 5, nombre: 'Estructuras de Datos', nrc: 48215 },
   tutor,
@@ -72,7 +72,7 @@ export const choqueBasesDeDatos = {
   },
 }
 
-export const proximaSesion = {
+const proximaSesion = {
   idHorario: 32,
   fecha: '2026-10-07',
   dia: 'MIERCOLES',
@@ -152,7 +152,7 @@ export const semana = [
   },
 ]
 
-export const basesDeDatos = (cambios = {}) =>
+const basesDeDatos = (cambios = {}) =>
   tutoriaResumen({
     idTutoria: 7,
     materia: { idMateria: 2, nombre: 'Bases de Datos', nrc: 48241 },

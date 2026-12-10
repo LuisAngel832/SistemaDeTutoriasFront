@@ -3,7 +3,7 @@
 const MS_POR_MINUTO = 60_000
 const MS_POR_DIA = 24 * 60 * MS_POR_MINUTO
 
-export const ZONA_NEGOCIO = 'America/Mexico_City'
+const ZONA_NEGOCIO = 'America/Mexico_City'
 
 // en-CA formatea como "YYYY-MM-DD".
 const formatoISO = new Intl.DateTimeFormat('en-CA', {

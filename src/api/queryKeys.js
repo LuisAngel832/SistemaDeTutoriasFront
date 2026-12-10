@@ -38,7 +38,6 @@ export const clavesSesiones = {
 }
 
 export const clavesComentarios = {
-  todos: ['comentarios'],
   deTutoria: (idTutoria) => ['comentarios', String(idTutoria)],
 }
 

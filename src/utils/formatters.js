@@ -25,7 +25,7 @@ const MESES_CORTOS = MESES.map((mes) => mes.slice(0, 3))
 
 const listaY = new Intl.ListFormat('es', { type: 'conjunction' })
 
-export const capitalizar = (texto) => (texto ? texto[0].toUpperCase() + texto.slice(1) : '')
+const capitalizar = (texto) => (texto ? texto[0].toUpperCase() + texto.slice(1) : '')
 
 // "Rocío Hernández Aguilar" a partir de { nombre, apellidos }.
 export const nombreCompleto = ({ nombre, apellidos } = {}) =>
@@ -156,7 +156,7 @@ const minutosDe = (hora) => {
   return Number.isFinite(horas) ? horas * 60 + (minutos || 0) : null
 }
 
-export const duracionEnMinutos = (horaInicio, horaFin) => {
+const duracionEnMinutos = (horaInicio, horaFin) => {
   const inicio = minutosDe(horaInicio)
   const fin = minutosDe(horaFin)
   return inicio == null || fin == null ? null : fin - inicio

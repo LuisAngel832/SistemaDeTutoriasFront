@@ -92,7 +92,7 @@ const extraerMensaje = (cuerpo, fallback) => {
   return fallback
 }
 
-export async function request(
+async function request(
   path,
   { method = 'GET', body, auth = true, signal, timeout = TIMEOUT_MS, esquema } = {},
 ) {
